@@ -1,0 +1,55 @@
+{
+  "manifestVersion": 2,
+  "id": "github-signin",
+  "name": "Sign in with GitHub",
+  "version": "1.0.0",
+  "author": "Innovayse",
+  "description": "Lets clients sign in to Hostpanel with their GitHub account. The panel links the GitHub account by its stable id and uses only the primary, verified email.",
+  "type": "App",
+  "capabilities": ["signIn"],
+  "category": "Authentication",
+  "color": "#24292F",
+  "tags": ["github", "sign-in", "oauth", "login"],
+  "icon": "assets/icon.png",
+  "entryPoint": "Innovayse.Hostpanel.Plugins.GitHubSignIn.Application.GitHubSignInPlugin",
+  "sdkVersion": "1.0",
+  "license": "Proprietary",
+  "sdkPackageVersion": "3.19.0",
+  "minHostVersion": "0.12.0",
+  "permissions": [],
+  "documentationUrl": "https://github.com/innovayse/hostpanel-github-signin#readme",
+  "supportUrl": "https://github.com/innovayse/hostpanel-github-signin/issues",
+  "showInIntegrations": true,
+  "integrationsCategory": "Authentication",
+  "settings": [
+    { "key": "client_id", "label": "setting.clientId", "type": "text", "required": true, "description": "setting.clientId.help", "placeholder": "Ov23lixxxxxxxxxxxxxx" },
+    { "key": "client_secret", "label": "setting.clientSecret", "type": "secret", "required": true, "description": "setting.clientSecret.help" },
+    { "key": "allow_signup", "label": "setting.allowSignup", "type": "boolean", "required": false, "default": "true", "description": "setting.allowSignup.help" }
+  ],
+  "locales": {
+    "en": {
+      "setting.clientId": "Client ID",
+      "setting.clientId.help": "The Client ID of the OAuth App created under GitHub Settings, Developer settings, OAuth Apps.",
+      "setting.clientSecret": "Client secret",
+      "setting.clientSecret.help": "A client secret generated for the same OAuth App. Stored encrypted and never shown again or written to a log.",
+      "setting.allowSignup": "Offer GitHub sign-up",
+      "setting.allowSignup.help": "Let people without a GitHub account create one on the GitHub sign-in page. Whether a new panel client may be created is decided by the panel's own sign-in settings."
+    },
+    "ru": {
+      "setting.clientId": "Client ID",
+      "setting.clientId.help": "Client ID приложения OAuth App, созданного в GitHub: Settings, Developer settings, OAuth Apps.",
+      "setting.clientSecret": "Client secret",
+      "setting.clientSecret.help": "Секрет, созданный для того же OAuth App. Хранится в зашифрованном виде, больше не показывается и не пишется в журнал.",
+      "setting.allowSignup": "Предлагать регистрацию в GitHub",
+      "setting.allowSignup.help": "Позволить людям без аккаунта GitHub создать его на странице входа GitHub. Можно ли создать нового клиента панели, решают настройки входа самой панели."
+    },
+    "hy": {
+      "setting.clientId": "Client ID",
+      "setting.clientId.help": "GitHub-ում ստեղծված OAuth App-ի Client ID-ն՝ Settings, Developer settings, OAuth Apps։",
+      "setting.clientSecret": "Client secret",
+      "setting.clientSecret.help": "Նույն OAuth App-ի համար ստեղծված գաղտնի բանալին։ Պահվում է գաղտնագրված, այլևս չի ցուցադրվում և չի գրվում մատյանում։",
+      "setting.allowSignup": "Առաջարկել գրանցում GitHub-ում",
+      "setting.allowSignup.help": "Թույլ տալ GitHub հաշիվ չունեցողներին այն ստեղծել GitHub-ի մուտքի էջում։ Վահանակի նոր հաճախորդ ստեղծելու հարցը որոշում են վահանակի մուտքի կարգավորումները։"
+    }
+  }
+}

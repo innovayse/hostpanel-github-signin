@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Innovayse.Hostpanel.Plugins.GitHubSignIn", "src\Innovayse.Hostpanel.Plugins.GitHubSignIn\Innovayse.Hostpanel.Plugins.GitHubSignIn.csproj", "{3C1F7E52-8B4A-4D2E-9F61-2A7C5D0E8B14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Innovayse.Hostpanel.Plugins.GitHubSignIn.Tests", "tests\Innovayse.Hostpanel.Plugins.GitHubSignIn.Tests\Innovayse.Hostpanel.Plugins.GitHubSignIn.Tests.csproj", "{6E2B9A47-1D3C-4F85-A0B6-7C4E8D2F1A93}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3C1F7E52-8B4A-4D2E-9F61-2A7C5D0E8B14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C1F7E52-8B4A-4D2E-9F61-2A7C5D0E8B14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C1F7E52-8B4A-4D2E-9F61-2A7C5D0E8B14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C1F7E52-8B4A-4D2E-9F61-2A7C5D0E8B14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E2B9A47-1D3C-4F85-A0B6-7C4E8D2F1A93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E2B9A47-1D3C-4F85-A0B6-7C4E8D2F1A93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E2B9A47-1D3C-4F85-A0B6-7C4E8D2F1A93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E2B9A47-1D3C-4F85-A0B6-7C4E8D2F1A93}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
