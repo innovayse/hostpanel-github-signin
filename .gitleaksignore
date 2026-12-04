@@ -1,0 +1,3 @@
+# gitleaks false positives, reviewed: test fixtures with synthetic or documented sample values, PEM marker strings, format samples and character alphabets. No live credential.
+d352119355462bee5c2b525fdd15964446842e3e:tests/Innovayse.Hostpanel.Plugins.GitHubSignIn.Tests/Support/GitHubSamples.cs:github-oauth:18
+d352119355462bee5c2b525fdd15964446842e3e:tests/Innovayse.Hostpanel.Plugins.GitHubSignIn.Tests/Support/GitHubSamples.cs:github-oauth:42
